@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>FRESH WEAR SINCE 2025</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Green E-commerce</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* CSS sẽ được đặt ở đây */
+        /* Hoặc bạn có thể tạo file style.css và dán phần CSS bên dưới vào đó */
+    </style>
+</head>
+    <style>
+
+:root {
+    --primary-green: #4CAF50; /* Xanh lá chính */
+    --accent-green: #66BB6A; /* Xanh lá phụ */
+    --light-grey: #F5F5F5;
+    --dark-text: #333;
+    --red-sale: #FF5722; /* Màu đỏ cho Sale, để tạo điểm nhấn */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: var(--dark-text);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--dark-text);
+}
+
+/* --- 1. Header Top --- */
+.header-top {
+    background-color: var(--accent-green);
+    color: #fff;
+    font-size: 14px;
+    padding: 5px 0;
+}
+
+.header-top .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.user-menu a {
+    color: #fff;
+    margin-left: 15px;
+}
+
+/* --- 2. Main Header --- */
+.main-header {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.flex-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--primary-green);
+}
+
+.search-box {
+    display: flex;
+    width: 40%;
+    border: 2px solid var(--primary-green);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.search-box input {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box button {
+    background-color: var(--primary-green);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.cart-info {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--primary-green);
+}
+
+.cart-info i {
+    margin-right: 5px;
+}
+
+/* --- 3. Main Nav --- */
+.main-nav {
+    background-color: var(--primary-green);
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.flex-nav {
+    display: flex;
+    align-items: center;
+}
+
+.category-menu {
+    background-color: #2e7d32; /* Màu đậm hơn */
+    padding: 15px 20px;
+    font-weight: bold;
+    width: 250px; /* Độ rộng của cột danh mục */
+    text-align: center;
+    cursor: pointer;
+}
+
+.category-menu i {
+    margin-right: 10px;
+}
+
+.main-links {
+    list-style: none;
+    display: flex;
+    padding-left: 30px;
+}
+
+.main-links li a {
+    color: white;
+    padding: 15px 20px;
+    display: block;
+}
+
+.main-links li a:hover, .main-links li a.active {
+    background-color: var(--accent-green);
+}
+
+/* --- 4. Banner & Quảng cáo --- */
+.main-content-area {
+    display: flex;
+}
+
+.sidebar-category {
+    width: 250px;
+    padding-right: 20px;
+}
+
+.sidebar-category h3 {
+    padding: 10px 0;
+    font-size: 18px;
+    border-bottom: 2px solid var(--primary-green);
+    margin-bottom: 10px;
+    color: var(--primary-green);
+}
+
+.sidebar-category ul {
+    list-style: none;
+}
+
+.sidebar-category li a {
+    display: block;
+    padding: 8px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.sidebar-category li a i {
+    color: var(--accent-green);
+    margin-right: 10px;
+}
+
+.sidebar-category li a:hover {
+    color: var(--primary-green);
+}
+
+.banner-section {
+    flex-grow: 1;
+    display: grid;
+    grid-template-areas: 
+        "main-banner promo-banners"
+        "main-banner promo-banners";
+    gap: 15px;
+    grid-template-columns: 2fr 1.2fr; /* Tùy chỉnh tỉ lệ cột */
+}
+
+.main-banner, .promo-item {
+    background-color: var(--light-grey);
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    min-height: 250px; /* Giả lập chiều cao cho banner */
+}
+
+.promo-text {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: var(--red-sale);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.promo-banners {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}
+
+/* --- Placeholder Images (Quan trọng để giữ layout) --- */
+.placeholder-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.5; /* Làm mờ để dễ nhìn hơn */
+}
+
+/* --- 5. Product Grid --- */
+.product-grid-section {
+    padding: 30px 0;
+    background-color: var(--light-grey);
+}
+
+.section-title {
+    text-align: center;
+    color: var(--dark-text);
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary-green);
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+    position: relative;
+    transition: box-shadow 0.3s;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 5px 10px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border-top-right-radius: 5px;
+}
+
+.green-badge {
+    background-color: var(--primary-green);
+}
+
+.product-name {
+    font-size: 16px;
+    margin: 10px 0 5px;
+    height: 40px; /* Giữ chiều cao cố định */
+}
+
+.product-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--red-sale);
+    margin-bottom: 5px;
+}
+
+.product-price.old-price {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.product-price.current-price {
+    color: var(--red-sale);
+    font-size: 18px;
+}
+
+
+.add-to-cart-btn {
+    background-color: var(--primary-green);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #388E3C;
+}
+
+/* --- 6. Promo Callout --- */
+.promo-callout {
+    padding: 40px 0;
+}
+
+.callout-inner {
+    background: linear-gradient(to right, #e8f5e9, var(--accent-green));
+    padding: 30px;
+    border-radius: 5px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.text-large {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--dark-text);
+}
+
+.text-small {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.discount-percent {
+    font-size: 40px;
+    font-weight: 900;
+    color: var(--red-sale);
+    display: block;
+    margin-top: 10px;
+}
+
+/* --- 7. Footer --- */
+.main-footer {
+    background-color: var(--dark-text);
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+    <div class="header-top">
+        <div class="container">
+            <p>Hotline: 0123.456.789</p>
+            <div class="user-menu">
+                <a href="#">Kiểm tra đơn hàng</a>
+                <a href="#">Đăng nhập</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container flex-header">
+            <div class="logo">FRESH WEAR</div>
+            <div class="search-box">
+                <input type="text" placeholder="Tìm kiếm sản phẩm...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="cart-info">
+                <i class="fas fa-shopping-cart"></i>
+                <span>Giỏ hàng (0)</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container flex-nav">
+            <div class="category-menu">
+                <i class="fas fa-bars"></i>
+                Tất cả Danh mục
+            </div>
+            <ul class="main-links">
+                <li><a href="#" class="trangchu.html">Trang chủ</a></li>
+                <li><a href="#">Sản phẩm mới</a></li>
+                <li><a href="#">Khuyến mãi HOT</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="main-content-area container">
+        <aside class="sidebar-category">
+            <h3>Danh mục</h3>
+            <ul>
+                <li><a href="#"><i class="fas fa-mobile-alt"></i> Thời trang nam </a></li>
+                <li><a href="#"><i class="fas fa-tshirt"></i> Thời trang nữ</a></li>
+                <li><a href="#"><i class="fas fa-lightbulb"></i> Phụ kiện </a></li>
+                <li><a href="#"><i class="fas fa-utensils"></i> Túi xách </a></li>
+                <li><a href="#"><i class="fas fa-home"></i> Giày thể thao </a></li>
+                <li><a href="#"><i class="fas fa-child"></i> Giày cao gót </a></li>
+            </ul>
+        </aside>
+
+        <section class="banner-section">
+            <div class="main-banner">
+                <p class="promo-text">MIỄN PHÍ SHIP ĐƠN HÀNG ĐẦU TIÊN</p>
+                <img src="placeholder-banner.png" alt="Main Banner" class="placeholder-img">
+            </div>
+            <div class="promo-banners">
+                <div class="promo-item small-1">
+                    <img src="placeholder-small-1.png" alt="Small Banner 1" class="placeholder-img">
+                </div>
+                <div class="promo-item small-2">
+                    <img src="placeholder-small-2.png" alt="Small Banner 2" class="placeholder-img">
+                </div>
+                <div class="promo-item large-right">
+                    <p class="product-title">Sản phẩm làm đẹp</p>
+                    <img src="placeholder-large-right.png" alt="Large Banner Right" class="placeholder-img">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="product-grid-section container">
+        <h2 class="section-title">Gợi ý tốt nhất</h2>
+        <div class="product-list">
+            <div class="product-card">
+                <div class="badge green-badge">HOT</div>
+                <img src="placeholder-product.png" alt="Sản phẩm 1" class="placeholder-img">
+                <p class="product-name">Kem dưỡng ẩm chuyên sâu</p>
+                <p class="product-price">180.000 đ</p>
+                <button class="add-to-cart-btn">MUA NGAY</button>
+            </div>
+            <div class="product-card">
+                <div class="badge green-badge">Sale 20%</div>
+                <img src="placeholder-product.png" alt="Sản phẩm 2" class="placeholder-img">
+                <p class="product-name">Áo thun cotton cao cấp</p>
+                <p class="product-price old-price">250.000 đ</p>
+                <p class="product-price current-price">200.000 đ</p>
+            </div>
+            <div class="product-card">
+                <img src="placeholder-product.png" alt="Sản phẩm 3" class="placeholder-img">
+                <p class="product-name">Tai nghe Bluetooth</p>
+                <p class="product-price">350.000 đ</p>
+                <button class="add-to-cart-btn">MUA NGAY</button>
+            </div>
+            <div class="product-card">
+                <img src="placeholder-product.png" alt="Sản phẩm 4" class="placeholder-img">
+                <p class="product-name">Balo chống nước</p>
+                <p class="product-price">450.000 đ</p>
+                <button class="add-to-cart-btn">MUA NGAY</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="promo-callout container">
+        <div class="callout-inner">
+            <p class="text-large">TÚI LỄ KHUYẾN MÃI - THỎA SỨC MUA SẮM</p>
+            <p class="text-small">Áp dụng cho tất cả các sản phẩm tại Fresh Green</p>
+            <span class="discount-percent">30% - 50%</span>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Fresh Green E-commerce. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
